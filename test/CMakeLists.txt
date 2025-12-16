@@ -10,7 +10,8 @@ add_subdirectory(
 
 add_executable(
     suite_teste_unitario
-    "main_test.cpp"
+    "matriz_test.cpp"
+    "sistema_test.cpp"
 )
 
 target_link_libraries(suite_teste_unitario gtest_main)
